@@ -1,0 +1,7 @@
+/* index.css - simple global styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f8fbfd;
+}

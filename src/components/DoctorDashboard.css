@@ -1,0 +1,52 @@
+.doctor-dashboard {
+  padding: 40px;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f4f9ff, #ffffff);
+  min-height: 100vh;
+}
+
+.dashboard-title {
+  color: #023e8a;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.dashboard-subtitle {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.records-table {
+  width: 90%;
+  margin: 0 auto;
+  border-collapse: separate;
+  border-spacing: 0 15px;
+  text-align: left;
+}
+
+.records-table th {
+  background-color: #0077b6;
+  color: white;
+  padding: 14px 18px;
+  font-size: 16px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.records-table td {
+  background-color: #ffffff;
+  padding: 14px 18px;
+  font-size: 15px;
+  color: #333;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.records-table tr {
+  transition: all 0.3s ease;
+}
+
+.records-table tr:hover td {
+  background-color: #e3f2fd;
+}

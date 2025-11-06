@@ -1,0 +1,69 @@
+.role-page {
+  background: linear-gradient(135deg, #e8f4fc, #fdfbfb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.role-card {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 500px;
+}
+
+.role-title {
+  font-size: 28px;
+  color: #0077b6;
+  margin-bottom: 10px;
+}
+
+.role-subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.role-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.role-btn {
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: white;
+  font-weight: 500;
+}
+
+.role-btn span {
+  display: block;
+  font-size: 12px;
+  color: #eaf6ff;
+}
+
+.role-btn.patient {
+  background-color: #0096c7;
+}
+
+.role-btn.doctor {
+  background-color: #0077b6;
+}
+
+.role-btn.admin {
+  background-color: #023e8a;
+}
+
+.role-btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}

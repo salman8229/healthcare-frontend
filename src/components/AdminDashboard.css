@@ -1,0 +1,94 @@
+.admin-dashboard {
+  padding: 40px;
+  background: linear-gradient(135deg, #e6f7ff, #ffffff);
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.admin-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.admin-header h1 {
+  color: #023e8a;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.admin-header p {
+  color: #555;
+  font-size: 16px;
+}
+
+.doctor-section {
+  text-align: center;
+}
+
+.doctor-section h2 {
+  color: #0077b6;
+  margin-bottom: 25px;
+  font-size: 22px;
+}
+
+.doctor-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.doctor-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 280px;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+}
+
+.doctor-card h3 {
+  color: #023e8a;
+  margin-bottom: 10px;
+}
+
+.doctor-card p {
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.add-doctor-btn {
+  margin-top: 40px;
+  background: #0077b6;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s ease;
+}
+
+.add-doctor-btn:hover {
+  background: #023e8a;
+}
+
+.remove-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.remove-btn:hover {
+  background: #b02a37;
+}

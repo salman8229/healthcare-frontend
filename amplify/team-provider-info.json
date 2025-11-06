@@ -1,0 +1,23 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-healthcareplatform-dev-60c86-authRole",
+      "UnauthRoleArn": "arn:aws:iam::168023420043:role/amplify-healthcareplatform-dev-60c86-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::168023420043:role/amplify-healthcareplatform-dev-60c86-authRole",
+      "Region": "eu-west-3",
+      "DeploymentBucketName": "amplify-healthcareplatform-dev-60c86-deployment",
+      "UnauthRoleName": "amplify-healthcareplatform-dev-60c86-unauthRole",
+      "StackName": "amplify-healthcareplatform-dev-60c86",
+      "StackId": "arn:aws:cloudformation:eu-west-3:168023420043:stack/amplify-healthcareplatform-dev-60c86/7875d1d0-b8c9-11f0-b3c5-0efa5ee1d8fd",
+      "AmplifyAppId": "d3msh1e84kwfrt"
+    },
+    "categories": {
+      "hosting": {
+        "S3AndCloudFront": {}
+      },
+      "auth": {
+        "healthcareplatform7ee4c78f": {}
+      }
+    }
+  }
+}
